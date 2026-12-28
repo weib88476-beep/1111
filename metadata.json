@@ -1,0 +1,6 @@
+{
+  "name": "洞见龙宫",
+  "description": "梅山龙宫 AI 多模态智慧探索平台网页版，支持全端自适应、多入口直达、真实 AI 识景与问答及离线知识库双模式。",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
